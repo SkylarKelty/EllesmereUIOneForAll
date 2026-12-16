@@ -1,0 +1,10 @@
+package-as: OneForAllCompanionForEllesmereUI
+enable-nolib-creation: no
+
+ignore:
+  - README.md
+  - logo.png
+
+required-dependencies:
+  - 1477613-ellesmereui
+  - 1714201-oneforall-forever
