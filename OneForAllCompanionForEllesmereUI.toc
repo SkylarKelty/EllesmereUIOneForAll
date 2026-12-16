@@ -1,8 +1,8 @@
 ## Interface: 16001
-## Title: OneForAll Companion for EllesmereUI
+## Title: |cff0cd29fEllesmereUI|r OneForAll Companion
 ## Author: SkylarKelty
-## Category: User Interface
-## Group: SkylarKelty
+## Category: |cff0cd29fEllesmere|rUI
+## Group: EllesmereUI
 ## X-License: MIT
 ## Notes: Theme OneForAll with Blizzard Skins+ and open its pages from EllesmereUI. Use /euiofa for settings.
 ## Version: 1.2.0
