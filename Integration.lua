@@ -71,8 +71,8 @@ EUI.RegisterPlugin(addon, {
 })
 
 api.RegisterPanel({
-    addon=addon, key=addon, label="EllesmereUI", desc=description,
-    icon="Interface\\AddOns\\EllesmereUI\\media\\eg-logo.tga",
+    addon=addon, key=addon, label="EllesmereUI Companion", desc=description,
+    icon="Interface\\AddOns\\" .. addon .. "\\Icon.tga",
     settings={
         { type="heading", text="Window appearance" },
         header.ofa, tabs.ofa, border.ofa,
