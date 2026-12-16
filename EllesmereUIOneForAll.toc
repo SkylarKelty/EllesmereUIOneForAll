@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: |cff0cd29fEllesmereUI|rOneForAll
+## Category: |cff0cd29fEllesmere|rUI
+## Group: EllesmereUI
+## Notes: Theme OneForAll with Blizzard Skins+ and open its pages from EllesmereUI. Use /euiofa for settings.
+## Version: 1.1.0
+## Dependencies: EllesmereUI, OneForAll
+## OptionalDeps: EllesmereUIBlizzardSkin
+## SavedVariables: OneForAllEUIDB
+## IconTexture: Interface\AddOns\EllesmereUI\media\eg-logo.tga
+
+Theme.lua
+Integration.lua
